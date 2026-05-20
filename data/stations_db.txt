@@ -1,0 +1,41 @@
+CODE,NAME,PROVINCE
+YUL,Montreal/Pierre Elliott Trudeau Intl,QC
+CYUL,Montreal/Pierre Elliott Trudeau Intl,QC
+YYZ,Toronto/Lester B. Pearson Intl,ON
+CYYZ,Toronto/Lester B. Pearson Intl,ON
+YVR,Vancouver Intl,BC
+CYVR,Vancouver Intl,BC
+YYC,Calgary Intl,AB
+CYYC,Calgary Intl,AB
+YQB,Quebec/Jean Lesage Intl,QC
+CYQB,Quebec/Jean Lesage Intl,QC
+YOW,Ottawa/Macdonald-Cartier Intl,ON
+CYOW,Ottawa/Macdonald-Cartier Intl,ON
+YHZ,Halifax/Stanfield Intl,NS
+CYHZ,Halifax/Stanfield Intl,NS
+YWG,Winnipeg/Richardson Intl,MB
+CYWG,Winnipeg/Richardson Intl,MB
+YEG,Edmonton Intl,AB
+CYEG,Edmonton Intl,AB
+YXE,Saskatoon/John G. Diefenbaker Intl,SK
+CYXE,Saskatoon/John G. Diefenbaker Intl,SK
+YYT,St. John's Intl,NL
+CYYT,St. John's Intl,NL
+YYJ,Victoria Intl,BC
+CYYJ,Victoria Intl,BC
+YQR,Regina Intl,SK
+CYQR,Regina Intl,SK
+YFC,Fredericton Intl,NB
+CYFC,Fredericton Intl,NB
+YQM,Greater Moncton Intl,NB
+CYQM,Greater Moncton Intl,NB
+YXU,London Intl,ON
+CYXU,London Intl,ON
+YQT,Thunder Bay Intl,ON
+CYQT,Thunder Bay Intl,ON
+YXY,Whitehorse Intl,YT
+CYXY,Whitehorse Intl,YT
+YZF,Yellowknife,NT
+CYZF,Yellowknife,NT
+YDF,Deer Lake,NL
+CYDF,Deer Lake,NL
